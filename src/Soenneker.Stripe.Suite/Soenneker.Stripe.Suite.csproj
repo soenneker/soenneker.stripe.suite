@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Stripe.Customers" Version="11.0.1288" />
+        <PackageReference Include="Soenneker.Stripe.Customers" Version="11.0.1289" />
         <PackageReference Include="Soenneker.Stripe.InvoiceItems" Version="11.0.379" />
         <PackageReference Include="Soenneker.Stripe.PaymentIntents" Version="11.0.1349" />
         <PackageReference Include="Soenneker.Stripe.PaymentMethods" Version="11.0.1331" />
