@@ -46,12 +46,12 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Stripe.Customers" Version="11.0.1307" />
-        <PackageReference Include="Soenneker.Stripe.InvoiceItems" Version="11.0.397" />
-        <PackageReference Include="Soenneker.Stripe.PaymentIntents" Version="11.0.1371" />
-        <PackageReference Include="Soenneker.Stripe.PaymentMethods" Version="11.0.1349" />
-        <PackageReference Include="Soenneker.Stripe.SetupIntents" Version="11.0.572" />
-        <PackageReference Include="Soenneker.Stripe.SubscriptionItems" Version="11.0.396" />
-        <PackageReference Include="Soenneker.Stripe.Subscriptions" Version="11.0.1496" />
+        <PackageReference Include="Soenneker.Stripe.Customers" Version="11.0.1309" />
+        <PackageReference Include="Soenneker.Stripe.InvoiceItems" Version="11.0.399" />
+        <PackageReference Include="Soenneker.Stripe.PaymentIntents" Version="11.0.1372" />
+        <PackageReference Include="Soenneker.Stripe.PaymentMethods" Version="11.0.1352" />
+        <PackageReference Include="Soenneker.Stripe.SetupIntents" Version="11.0.574" />
+        <PackageReference Include="Soenneker.Stripe.SubscriptionItems" Version="11.0.398" />
+        <PackageReference Include="Soenneker.Stripe.Subscriptions" Version="11.0.1498" />
     </ItemGroup>
 </Project>
