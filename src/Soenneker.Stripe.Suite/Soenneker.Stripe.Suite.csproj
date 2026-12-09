@@ -50,8 +50,8 @@
         <PackageReference Include="Soenneker.Stripe.InvoiceItems" Version="11.0.407" />
         <PackageReference Include="Soenneker.Stripe.PaymentIntents" Version="11.0.1381" />
         <PackageReference Include="Soenneker.Stripe.PaymentMethods" Version="11.0.1363" />
-        <PackageReference Include="Soenneker.Stripe.SetupIntents" Version="11.0.584" />
-        <PackageReference Include="Soenneker.Stripe.SubscriptionItems" Version="11.0.405" />
+        <PackageReference Include="Soenneker.Stripe.SetupIntents" Version="11.0.585" />
+        <PackageReference Include="Soenneker.Stripe.SubscriptionItems" Version="11.0.406" />
         <PackageReference Include="Soenneker.Stripe.Subscriptions" Version="11.0.1506" />
     </ItemGroup>
 </Project>
