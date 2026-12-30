@@ -49,7 +49,7 @@
         <PackageReference Include="Soenneker.Stripe.Customers" Version="11.0.1369" />
         <PackageReference Include="Soenneker.Stripe.InvoiceItems" Version="11.0.455" />
         <PackageReference Include="Soenneker.Stripe.PaymentIntents" Version="11.0.1439" />
-        <PackageReference Include="Soenneker.Stripe.PaymentMethods" Version="11.0.1419" />
+        <PackageReference Include="Soenneker.Stripe.PaymentMethods" Version="11.0.1420" />
         <PackageReference Include="Soenneker.Stripe.SetupIntents" Version="11.0.642" />
         <PackageReference Include="Soenneker.Stripe.SubscriptionItems" Version="11.0.454" />
         <PackageReference Include="Soenneker.Stripe.Subscriptions" Version="11.0.1557" />
